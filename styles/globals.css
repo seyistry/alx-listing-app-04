@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+
+@theme inline {
+  --color-primary: #34967C;
+  --color-secondary: #161117;
+  --radius-50: 50px;
+  --font-sans: var(--font-source-sans);
+  --font-mono: var(--font-quicksand);
+}
